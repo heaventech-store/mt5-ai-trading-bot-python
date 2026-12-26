@@ -1,5 +1,5 @@
 ZAMAN QUANT AI — Algorithmic Multi-Pair MT5 Trading Engine
-
+![Dashboard Zaman Quant AI](dasbor.png)
 Desktop application untuk analisa teknikal multi-timeframe, manajemen risiko otomatis, dan eksekusi order berbasis Python, MetaTrader 5, PySide6, dan Google Gemini AI.
 
 Fitur Utama
