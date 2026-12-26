@@ -32,7 +32,7 @@ Cara Menjalankan
 
 Clone repository ini:
 
-git clone https://github.com/USERNAME_KAMU/zaman-quant-ai-mt5.git
+git clone https://github.com/heaventech-store/mt5-ai-trading-bot-python.git
 
 
 Salin .env.example menjadi .env, lalu isi konfigurasi (opsional: GEMINI_API_KEY).
