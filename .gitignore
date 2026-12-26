@@ -1,0 +1,28 @@
+Rahasia & Konfigurasi Lokal (JANGAN DI-UPLOAD!)
+
+.env
+.env.txt
+*.key
+
+Virtual Environment & Cache Python
+
+.venv/
+venv/
+pycache/
+*.py[cod]
+*$py.class
+
+Database & Log Lokal
+
+database/.db
+database/.db-wal
+database/.db-shm
+database/.json
+crash_log.txt
+
+Hasil Build PyInstaller
+
+build/
+dist/
+*.spec
+backup_v10_before_v11/
